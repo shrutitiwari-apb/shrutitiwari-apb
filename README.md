@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Shruti Tiwari 👋
 
-<!--
-**shrutitiwari-apb/shrutitiwari-apb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Banking professional with experience in Compliance, Audit, Fraud Risk Awareness, and Business Operations at Airtel Payments Bank.
 
-Here are some ideas to get you started:
+## Expertise
+🔹 Compliance & Governance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔹 Fraud Risk Awareness
+
+🔹 Audit Management
+
+🔹 Customer & Merchant Engagement
+
+🔹 Business Performance Monitoring
+
+## Skills
+- Compliance Monitoring
+- Risk Assessment
+- Fraud Prevention
+- Stakeholder Management
+- Excel & Reporting
+
+## Current Focus
+📈 Driving operational excellence
+
+🛡️ Strengthening compliance culture
+
+🤝 Enhancing customer awareness against fraud
+
+## Connect With Me
+LinkedIn: https://www.linkedin.com/in/shruti-tiwari-1b7338212?utm_source=share_via&utm_content=profile&utm_medium=member_android
